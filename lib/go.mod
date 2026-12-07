@@ -1,9 +1,9 @@
 module github.com/SENERGY-Platform/mgw-module-manager/lib
 
-go 1.22
+go 1.27
 
 require (
 	github.com/SENERGY-Platform/go-service-base/srv-info-hdl v0.2.0
 	github.com/SENERGY-Platform/mgw-container-engine-wrapper/lib v0.20.0
-	github.com/SENERGY-Platform/mgw-module-lib v0.34.2
+	github.com/SENERGY-Platform/mgw-module-lib v0.34.3
 )
