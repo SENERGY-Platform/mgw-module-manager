@@ -7,7 +7,7 @@ WORKDIR /go/src/app
 
 RUN CGO_ENABLED=0 GOOS=linux go build -o bin -ldflags="-X 'main.version=$VERSION'" main.go
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN mkdir -p /opt/module-manager/service
 WORKDIR /opt/module-manager
